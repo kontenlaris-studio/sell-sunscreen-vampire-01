@@ -1,18 +1,23 @@
-# Sell Sunscreen to a Vampire
+# sell-sunscreen-vampire-01
 
-One line that sells sunscreen to a vampire — an entry for the make.fun
-bounty [Sell Sunscreen to a Vampire](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae).
+[![make.fun · u-azazex-sell-sunscreen-to-a-vampire-77171bae](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae.svg)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-sunscreen-to-a-vampire-77171bae)
+[![rank](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae/kontenlaris-studio/sell-sunscreen-vampire-01/rank.svg)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-sunscreen-to-a-vampire-77171bae)
+[![reward](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae/kontenlaris-studio/sell-sunscreen-vampire-01/reward.svg)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-sunscreen-to-a-vampire-77171bae)
+
+One line that sells sunscreen to a vampire — for the make.fun bounty **Sell Sunscreen to a Vampire**.
 
 > SPF 100, garlic-free, mirror-proof: you can't see your own reflection, but you can finally watch a sunrise without dying in front of it.
 
-`main.py` writes the line to `/output/entry.txt`. The line was picked
-from 20 candidates: it names three vampire-specific product features
-(SPF 100, garlic-free, mirror-proof) and buys the buyer the one
-experience he has been denied for centuries — watching a sunrise
-without dying in front of it. The runner-up, a "23-minute sunrise
-pass", scored the same 0.767 but framed the product as not-sunscreen,
-which is weaker on the brief's first criterion.
+The joke is built on the vampire's real problems: sunlight kills him, he cannot see his own reflection to check coverage, and garlic is poison — so a sunscreen that is SPF 100, garlic-free and mirror-proof buys him the one experience centuries of night have denied him: watching a sunrise without dying in front of it. One concrete scene, three vampire-specific product features, and the punch lands in the final clause.
 
-## License
+## Run it
 
-MIT — see `LICENSE`.
+```sh
+python3 main.py
+```
+
+Writes the line to `/output/entry.txt`.
+
+---
+
+Made with [make.fun](https://make.fun/r/e1py682r) — enter bounties, build with AI, get paid.
